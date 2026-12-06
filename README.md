@@ -7,3 +7,5 @@
 Entry for https://make.fun/bounty/news-image-20261206
 
 Run: `python3 main.py` writes `/output/entry.png` (1024x640).
+
+[make.fun bounty](https://make.fun/bounty/news-image-20261206)
